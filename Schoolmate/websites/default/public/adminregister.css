@@ -1,0 +1,120 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Background with faded image ===== */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* center content horizontally */
+    justify-content: flex-start;
+    min-height: 100vh;
+
+    /* Use your original image filename */
+    background: url("image/WhatsApp Image 2025-08-12 at 12.36.36_ab85230f.jpg") no-repeat center top;
+    background-size: 60% 100%;  /* cover 60% width in the middle, full height */
+
+    position: relative;
+    padding: 30px 0; /* padding top/bottom, sides are blank */
+}
+
+/* Overlay to fade background */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;             /* start overlay from 20% */
+    width: 70%;            /* overlay only on image area */
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.7); /* makes background lighter */
+    z-index: 0;
+}
+
+/* ===== Header (Logo + Brand) ===== */
+.header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 60%;          /* same width as image */
+    max-width: 1200px;
+    position: relative;
+    z-index: 1;
+}
+.logo {
+    width: 28px;
+    margin-right: 8px;
+}
+.brand {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ===== Form Container ===== */
+.form-container {
+    width: 40%;            /* cover middle 60% */
+    max-width: 1200px;
+    text-align: left;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== Title ===== */
+.form-container h2 {
+    text-align: center;
+    color: #2E2B5F;
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+/* ===== Labels ===== */
+label {
+    font-size: 15px;
+    margin-bottom: 6px;
+    display: block;
+    font-weight: 500;
+    color: #222;
+}
+
+/* ===== Inputs ===== */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 22px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fff;
+}
+
+input:focus {
+    border-color: #2E2B5F;
+    outline: none;
+}
+
+/* ===== Button ===== */
+.btn {
+    width: 100%;
+    background-color: #2E2B5F;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #241f50;
+}
